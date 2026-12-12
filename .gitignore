@@ -1,0 +1,26 @@
+# .NET build artifacts
+bin/
+obj/
+
+# Environment & secrets (NEVER commit .env)
+.env
+.env.local
+.env.*.local
+
+# SQLite database files
+*.db
+*.db-shm
+*.db-wal
+
+# Uploaded user media
+wwwroot/uploads/*
+!wwwroot/uploads/.gitkeep
+
+# Node & editor files
+node_modules/
+dist/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
